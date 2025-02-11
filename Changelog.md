@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-### Version 2.0.0  - Released 11.02.2025
+## Version 2.0.0  - Released 11.02.2025
 
 #### Added
 - Added SMTP configuration

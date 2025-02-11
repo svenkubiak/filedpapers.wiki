@@ -32,10 +32,10 @@ All notable changes to this project will be documented in this file.
 - Added more unit tests
 
 #### Changed
-- Move all "can not be null" to a dedicated class
+- Moved all "can not be null" to a dedicated class
 
 #### Other
-- Various refactorings and improvments
+- Various refactorings and improvements
 
 ## Version 1.0.0 - Released 13.01.2025
 

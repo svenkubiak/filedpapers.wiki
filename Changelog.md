@@ -17,12 +17,12 @@ All notable changes to this project will be documented in this file.
 - Various refactorings and improvements
 - Version bumps
 
-### Version 1.0.2  - Released 18.01.2025
+## Version 1.0.2  - Released 18.01.2025
 
 #### Added
 - Added ETag handling for retrieving bookmarks from a category
 
-### Version 1.0.1 - Released 15.01.2025
+## Version 1.0.1 - Released 15.01.2025
 
 #### Added
 - Added cyclonedx for SBMO generation
@@ -37,7 +37,7 @@ All notable changes to this project will be documented in this file.
 #### Other
 - Various refactorings and improvments
 
-### Version 1.0.0 - Released 13.01.2025
+## Version 1.0.0 - Released 13.01.2025
 
 #### Added
 - Initial release

@@ -19,20 +19,20 @@ SMTP_DEBUG=false
 You also need to added the following values to your config.yaml
 
 ```
-    environment:
-      JAVA_OPTS: >
-        ...
-        -Dapi.challengeToken.secret=${CHALLENGE_TOKEN_SECRET}
-        -Dapplication.url=${APPLICATION_URL}
-        -Dsmtp.host=${SMTP_HOST}
-        -Dsmtp.port=${SMTP_PORT}
-        -Dsmtp.authentication=${SMTP_AUTHENTICATION}
-        -Dsmtp.username=${SMTP_USERNAME}
-        -Dsmtp.password=${SMTP_PASSWORD}
-        -Dsmtp.from=${SMTP_FROM}
-        -Dsmtp.protocol=${SMTP_PROTOCOL}
-        -Dsmtp.debug=${SMTP_DEBUG}  
-        ...
+environment:
+   JAVA_OPTS: >
+   ...
+   -Dapi.challengeToken.secret=${CHALLENGE_TOKEN_SECRET}
+   -Dapplication.url=${APPLICATION_URL}
+   -Dsmtp.host=${SMTP_HOST}
+   -Dsmtp.port=${SMTP_PORT}
+   -Dsmtp.authentication=${SMTP_AUTHENTICATION}
+   -Dsmtp.username=${SMTP_USERNAME}
+   -Dsmtp.password=${SMTP_PASSWORD}
+   -Dsmtp.from=${SMTP_FROM}
+   -Dsmtp.protocol=${SMTP_PROTOCOL}
+   -Dsmtp.debug=${SMTP_DEBUG}  
+   ...
 ```
 
 You also need to added the following values to your compose.yaml

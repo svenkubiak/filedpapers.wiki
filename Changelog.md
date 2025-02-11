@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - Added confirmation of email address after registration
 - Added information email after password change
 - Added additional unit tests
+- Added change email flow
 
 #### Changed
 - URL in web application now truncates after 30 characters

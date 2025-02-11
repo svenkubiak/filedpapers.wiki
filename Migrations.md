@@ -2,7 +2,7 @@
 
 Given the breaking changes, it was already necessary to release a major version update.
 
-When migration from 1.x you need to add and configure the following attributes to your .env file:
+When migration from 1.x you need to add and configure the following attributes to your `.env` file:
 
 ```
 APPLICATION_URL=http://localhost
@@ -16,7 +16,7 @@ SMTP_PROTOCOL=smtptls
 SMTP_DEBUG=false
 ```
 
-You also need to added the following values to your config.yaml
+You also need to added the following values to your `config.yaml`
 
 ```
 environment:
@@ -35,7 +35,7 @@ environment:
    ...
 ```
 
-You also need to added the following values to your compose.yaml
+You also need to added the following values to your `compose.yaml`
 
 ```
 default:

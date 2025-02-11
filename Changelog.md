@@ -1,11 +1,28 @@
 All notable changes to this project will be documented in this file.
 
-### [1.0.2] - 18.01.2025
+### Version 2.0.0  - Released 11.02.2025
+
+#### Added
+- Added SMTP configuration
+- Added MFA to Web-Application and API
+- Added Password reset functionality
+- Added confirmation of email address after registration
+- Added information email after password change
+- Added additional unit tests
+
+#### Changed
+- URL in web application now truncates after 30 characters
+
+#### Other
+- Various refactorings and improvements
+- Version bumps
+
+### Version 1.0.2  - Released 18.01.2025
 
 #### Added
 - Added ETag handling for retrieving bookmarks from a category
 
-### [1.0.1] - 15.01.2025
+### Version 1.0.1 - Released 15.01.2025
 
 #### Added
 - Added cyclonedx for SBMO generation
@@ -20,7 +37,7 @@ All notable changes to this project will be documented in this file.
 #### Other
 - Various refactorings and improvments
 
-### [1.0.0] - 13.01.2025
+### Version 1.0.0 - Released 13.01.2025
 
 #### Added
 - Initial release

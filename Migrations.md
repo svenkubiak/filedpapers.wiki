@@ -16,7 +16,7 @@ SMTP_PROTOCOL=smtptls
 SMTP_DEBUG=false
 ```
 
-You also need to added the following values to your `config.yaml`
+You also need to added the following values to your `compose.yaml`
 
 ```
 environment:
@@ -35,7 +35,7 @@ environment:
    ...
 ```
 
-You also need to added the following values to your `compose.yaml`
+You also need to added the following values to your `config.yaml`
 
 ```
 default:

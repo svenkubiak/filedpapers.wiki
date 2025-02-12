@@ -14,7 +14,11 @@ SMTP_PASSWORD=password
 SMTP_FROM=email@localhost
 SMTP_PROTOCOL=smtptls
 SMTP_DEBUG=false
+...
+CHALLENGE_TOKEN_SECRET=your-secret
 ```
+
+Make sure to set a 64 characters random value for the challenge token secret.
 
 You also need to added the following attributes to your `compose.yaml` file:
 

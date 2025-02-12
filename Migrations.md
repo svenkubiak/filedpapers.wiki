@@ -20,7 +20,7 @@ CHALLENGE_TOKEN_SECRET=your-secret
 
 Make sure to set a 64 characters random value for the challenge token secret.
 
-You also need to added the following attributes to your `compose.yaml` file:
+You also need to added the following attributes to your `config/compose.yaml` file:
 
 ```
 environment:
@@ -39,7 +39,7 @@ environment:
    ...
 ```
 
-You also need to added the following attributes to your `config.yaml` file:
+You also need to added the following attributes to your `config/config.yaml` file:
 
 ```
 default:

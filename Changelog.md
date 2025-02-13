@@ -1,5 +1,14 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.0.1  - Released 13.02.2025
+
+#### Fixed
+- Fixed a typo in the confirmation mail
+- Fixed an issue that would require a category when adding an item
+
+#### Other
+- Minor improvement to the card layout
+
 ## Version 2.0.0  - Released 11.02.2025
 
 #### Added

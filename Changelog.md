@@ -47,7 +47,7 @@ All notable changes to this project will be documented in this file.
 ## Version 1.0.1 - Released 15.01.2025
 
 #### Added
-- Added cyclonedx for SBMO generation
+- Added cyclonedx for SBOM generation
 - Added jacoco plugin for code coverage analysis
 - Added option to delete account
 - Added 'restart: always' to compose.yaml

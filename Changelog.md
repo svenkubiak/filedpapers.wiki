@@ -1,10 +1,22 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.0  - Released 19.02.2025
+
+#### Added
+- Added i18n support
+- Added translations for German and English
+- Added info text in user profile
+- Added option to change the user language in user profile
+
+#### Other
+- Sonar refactorings
+- Minor refactorings and improvments
+
 ## Version 2.0.1  - Released 13.02.2025
 
 #### Fixed
 - Fixed a typo in the confirmation mail
-- Fixed an issue that would require a category when adding an item
+- Fixed an issue in the API that would require a category when adding an item
 
 #### Other
 - Minor improvement to the card layout

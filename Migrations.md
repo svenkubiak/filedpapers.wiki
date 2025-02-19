@@ -1,3 +1,11 @@
+## From 2.0.1 to 2.1.0
+
+Drop-in replacement
+
+## From 2.0.0 to 2.0.1
+
+Drop-in replacement
+
 ## From 1.0.2 to 2.0.0
 
 Given the breaking changes, it was already necessary to release a major version update.

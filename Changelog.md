@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## Version 2.1.2  - Released 21.02.2025
+## Version 2.1.3  - Released 21.02.2025
 
 #### Fixed
 - Fixed an issue that would not load the correct email template

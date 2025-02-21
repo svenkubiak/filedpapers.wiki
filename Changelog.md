@@ -1,5 +1,15 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.1  - Released 21.02.2025
+
+#### Added
+- Added missing translations
+- Added translations of emails
+
+#### Fixed
+- Fixed clipping of tooltip
+- Fixed an issue where the language cookie was not set correctly
+
 ## Version 2.1.0  - Released 19.02.2025
 
 #### Added

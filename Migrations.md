@@ -2,10 +2,6 @@
 
 Drop-in replacement
 
-## From 2.1.1 to 2.1.2
-
-Drop-in replacement
-
 ## From 2.1.0 to 2.1.1
 
 Drop-in replacement

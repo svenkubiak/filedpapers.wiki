@@ -5,6 +5,9 @@ All notable changes to this project will be documented in this file.
 #### Added
 - Added search functionality
 
+#### Other
+- Version bumps
+
 ## Version 2.1.3  - Released 21.02.2025
 
 #### Fixed

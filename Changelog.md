@@ -1,5 +1,17 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.5  - Released 10.03.2025
+
+#### Added
+- Added option to logout from all devices
+
+#### Fixed
+- Fixed typo in readme
+- Fixed typo on Toast when trash was emptied
+
+#### Other
+- Sonar refactorings
+
 ## Version 2.1.4  - Released 06.03.2025
 
 #### Added

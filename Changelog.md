@@ -1,5 +1,15 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.8  - Released 19.03.2025
+
+#### Fixed
+- Fixed build script to set the correct version
+
+## Version 2.1.8  - Released 19.03.2025
+
+#### Added
+- Version information in sidebar
+
 ## Version 2.1.7  - Released 19.03.2025
 
 #### Fixed

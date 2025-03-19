@@ -1,5 +1,10 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.7  - Released 19.03.2025
+
+#### Fixed
+- Fixed issue in new polling feature
+
 ## Version 2.1.6  - Released 19.03.2025
 
 #### Added

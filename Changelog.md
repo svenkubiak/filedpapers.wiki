@@ -1,5 +1,13 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.6  - Released 19.03.2025
+
+#### Added
+- Added polling for new items in each category
+
+#### Other
+- Sonar refactorings
+
 ## Version 2.1.5  - Released 10.03.2025
 
 #### Added

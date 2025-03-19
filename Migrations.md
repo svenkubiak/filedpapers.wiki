@@ -1,3 +1,7 @@
+## From 2.1.6 to 2.1.7
+
+Drop-in replacement
+
 ## From 2.1.5 to 2.1.6
 
 Drop-in replacement

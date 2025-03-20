@@ -1,6 +1,14 @@
 All notable changes to this project will be documented in this file.
 
-## Version 2.1.8  - Released 19.03.2025
+## Version 2.1.10  - Released 20.03.2025
+
+#### Added
+- Added about page
+
+#### Other
+- UI refactorings
+
+## Version 2.1.9  - Released 19.03.2025
 
 #### Fixed
 - Fixed build script to set the correct version

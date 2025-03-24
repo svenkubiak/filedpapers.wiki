@@ -1,5 +1,10 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.11  - Released 24.03.2025
+
+#### Other
+- Improvements and refactorings
+
 ## Version 2.1.10  - Released 20.03.2025
 
 #### Added

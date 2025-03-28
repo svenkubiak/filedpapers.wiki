@@ -1,5 +1,11 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.14  - Released 28.03.2025
+
+#### Fixed
+- Fixed an issue with polling when category was blank
+- Fixed 404 for placeholder images
+
 ## Version 2.1.13  - Released 28.03.2025
 
 #### Fixed

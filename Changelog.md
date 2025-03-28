@@ -1,5 +1,14 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.13  - Released 28.03.2025
+
+#### Fixed
+- Fix a bug that prevented adding an item via browser extension
+
+#### Other
+- Sonar refactorings
+- Improvements and refactorings
+
 ## Version 2.1.12  - Released 24.03.2025
 
 #### Other

@@ -1,5 +1,17 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.1.15  - Unreleased
+
+#### Added
+- Added additional tooltips
+
+#### Fixed
+- Fixed error when trying to delete an item in trash
+
+#### Other
+- Sonar refactorings
+- Version bumps
+
 ## Version 2.1.14  - Released 28.03.2025
 
 #### Fixed

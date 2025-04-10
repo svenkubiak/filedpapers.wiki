@@ -4,7 +4,9 @@ A new option to store images locally was added (disabled by default). However, a
 
 In your config.yaml add:
 
-'''
+
+
+```
 default:
   application:
 
@@ -13,12 +15,13 @@ default:
     images:
       store: arg{}
 
+```
 In your .env file add:
 
-'''
+```
 # Custom configuration
 STORE_IMAGES=false 
-'''
+```
 
 Set to true if you want to use the new option.
 

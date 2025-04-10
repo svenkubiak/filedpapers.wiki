@@ -30,7 +30,7 @@ In your compose.yaml set:
 ```
 JAVA_OPTS:
 ...
--Dapplication.store.images=${STORE_IMAGES}
+-Dapplication.images.store=${STORE_IMAGES}
 ```
 
 ## From 2.1.14 to 2.1.15

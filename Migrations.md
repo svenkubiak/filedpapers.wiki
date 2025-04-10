@@ -4,14 +4,10 @@ A new option to store images locally was added (disabled by default). However, a
 
 In your config/config.yaml add:
 
-
-
 ```
 default:
   application:
-
   ...
-
     images:
       store: arg{}
 

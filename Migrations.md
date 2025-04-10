@@ -25,6 +25,10 @@ STORE_IMAGES=false
 
 Set to true if you want to use the new option.
 
+In your compose.yaml set:
+
+        -Dapplication.store.images=${STORE_IMAGES}
+
 ## From 2.1.14 to 2.1.15
 
 Drop-in replacement

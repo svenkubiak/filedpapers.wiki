@@ -2,7 +2,7 @@
 
 A new option to store images locally was added (disabled by default). However, a new configuration option needs to be passed.
 
-In your config.yaml add:
+In your config/config.yaml add:
 
 
 
@@ -27,7 +27,11 @@ Set to true if you want to use the new option.
 
 In your compose.yaml set:
 
-        -Dapplication.store.images=${STORE_IMAGES}
+```
+JAVA_OPTS:
+...
+-Dapplication.store.images=${STORE_IMAGES}
+```
 
 ## From 2.1.14 to 2.1.15
 

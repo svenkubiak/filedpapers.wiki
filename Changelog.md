@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## Version 2.2.0  - Unreleased
+## Version 2.2.0  - Released 10.04.2025
 
 #### Added
 - Added new optional to store images locally

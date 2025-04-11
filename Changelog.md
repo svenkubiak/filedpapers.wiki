@@ -1,5 +1,13 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.2.1  - Released 11.04.2025
+
+#### Added
+- Added option to use enter/return key in modals
+
+#### Fixed
+- Fixed an issue that messed up the export from new local image storages
+
 ## Version 2.2.0  - Released 10.04.2025
 
 #### Added

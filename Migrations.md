@@ -1,3 +1,7 @@
+## From 2.2.0 to 2.2.1
+
+Drop-in replacement
+
 ## From 2.1.15 to 2.2.0
 
 A new option to store images locally was added (disabled by default). However, a new configuration option needs to be passed.

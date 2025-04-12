@@ -1,5 +1,14 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.2.2  - Unreleased
+
+#### Added
+- Added additional logging if an item could not be added
+- Added auto conversion of "older" images if store images was activated later
+
+#### Other
+- Version bumps
+
 ## Version 2.2.1  - Released 11.04.2025
 
 #### Added

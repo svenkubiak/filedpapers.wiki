@@ -1,5 +1,10 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.2.4  - Unreleased
+
+#### Added
+- Added logging to file outside the container
+
 ## Version 2.2.3  - Released 14.04.2025
 
 #### Other

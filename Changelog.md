@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 #### Added
 - Added logging to file outside the container
+- Added option to resync all items
 
 ## Version 2.2.3  - Released 14.04.2025
 

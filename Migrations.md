@@ -1,3 +1,14 @@
+## From 2.2.3 to 2.2.4
+
+If you want to use the new logging to file, you need to mount the /logs folder in your compose.yaml file.
+
+In your compose.yaml set:
+
+```
+volumes:
+ - ./logs:/logs
+```
+
 ## From 2.2.2 to 2.2.3
 
 Drop-in replacement

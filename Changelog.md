@@ -1,5 +1,10 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.2.3  - Released 14.04.2025
+
+#### Other
+- Improved link preview
+
 ## Version 2.2.2  - Released 14.04.2025
 
 #### Added

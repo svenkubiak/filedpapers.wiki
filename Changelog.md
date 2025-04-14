@@ -1,13 +1,15 @@
 All notable changes to this project will be documented in this file.
 
-## Version 2.2.2  - Unreleased
+## Version 2.2.2  - Released 14.04.2025
 
 #### Added
 - Added additional logging if an item could not be added
 - Added auto conversion of "older" images if store images was activated later
+- Added build-in link preview generator
 
 #### Other
 - Version bumps
+- Modal enter/return now only works on non-destructive action
 
 ## Version 2.2.1  - Released 11.04.2025
 

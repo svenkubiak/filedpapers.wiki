@@ -1,5 +1,12 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.3.7  - Unreleased
+
+#### Other
+- Modals do not auto close any more and wait for the request to finish
+- LinkPreview now supports the language of the user
+- Added creation of logs folder to install script and set current version to compose.yaml
+
 ## Version 2.3.6  - 15.04.2025
 
 #### Fixed

@@ -6,6 +6,8 @@ All notable changes to this project will be documented in this file.
 - Fixed multiple issues in LinkPreview generator
 - Fixed new file logging configuration
 
+#### Please do not using any version between 2.3.0 and 2.3.6!
+
 ## Version 2.3.0  - 14.04.2025
 
 #### Added

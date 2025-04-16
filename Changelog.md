@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## Version 2.3.7  - Unreleased
+## Version 2.3.7  - 16.04.2025
 
 #### Other
 - Modals do not auto close any more and wait for the request to finish

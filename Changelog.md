@@ -1,5 +1,10 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.3.8  - 17.04.2025
+
+#### Other
+- Minor code cleanup
+
 ## Version 2.3.7  - 16.04.2025
 
 #### Other

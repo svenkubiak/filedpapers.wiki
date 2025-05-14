@@ -1,3 +1,11 @@
+## From 2.3.8 to 2.3.9
+
+Drop-in replacement
+
+## From 2.3.7 to 2.3.8
+
+Drop-in replacement
+
 ## From 2.3.6 to 2.3.7
 
 Drop-in replacement

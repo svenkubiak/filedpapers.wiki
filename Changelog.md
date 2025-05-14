@@ -1,5 +1,14 @@
 All notable changes to this project will be documented in this file.
 
+## Version 2.3.9  - 14.05.2025
+
+#### Fixed
+- Fixed an issue that prevented Modals from closing
+
+#### Other
+- Minor code cleanup
+- Version bumps
+
 ## Version 2.3.8  - 17.04.2025
 
 #### Other

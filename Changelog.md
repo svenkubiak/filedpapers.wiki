@@ -1,5 +1,11 @@
 All notable changes to this project will be documented in this file.
 
+## Version 3.1.2  - 27.06.2025
+
+#### Other
+- Minor code cleanup
+- Version bumps
+
 ## Version 3.1.0  - 27.06.2025
 
 #### Added

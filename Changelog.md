@@ -1,7 +1,18 @@
 All notable changes to this project will be documented in this file.
 
+## Version 3.0.0  - 03.06.2025
+
+#### Added
+- Added new Metscraper docker image for preview image generation
+
+#### Other
+- Minor code cleanup
+- Version bumps
+
 ## Version 2.3.10  - 20.05.2025
 
+#### Other
+- Minor code cleanup
 - Version bumps
 
 ## Version 2.3.9  - 14.05.2025

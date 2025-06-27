@@ -1,3 +1,11 @@
+## From 3.0.0 to 3.1.0
+
+Given the new additional docker container, it is mandatory to update the compose.yaml 
+
+## From 2.3.10 to 3.0.0
+
+Given the new additional docker container, it is mandatory to update the compose.yaml 
+
 ## From 2.3.9 to 2.3.10
 
 Drop-in replacement

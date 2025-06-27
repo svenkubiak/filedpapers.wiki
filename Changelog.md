@@ -1,5 +1,14 @@
 All notable changes to this project will be documented in this file.
 
+## Version 3.1.0  - 27.06.2025
+
+#### Added
+- Added additional healthchecks in docker compose 
+
+#### Other
+- Minor code cleanup
+- Version bumps
+
 ## Version 3.0.0  - 03.06.2025
 
 #### Added

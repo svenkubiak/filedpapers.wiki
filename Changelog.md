@@ -1,5 +1,14 @@
 All notable changes to this project will be documented in this file.
 
+## Version 3.1.3  - 27.06.2025
+
+#### Fixed
+- Fixed an issue when adding a bookmark to a non-inbox category
+- Fixed an issue when an invalid category was passed to dashboard
+
+#### Other
+- Performance improvements on mongodb queries
+
 ## Version 3.1.2  - 27.06.2025
 
 #### Other

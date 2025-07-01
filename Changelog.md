@@ -1,5 +1,22 @@
 All notable changes to this project will be documented in this file.
 
+## Version 3.2.0  - Unreleased
+
+#### Added
+- Added the option to rename a category
+
+#### Fixed
+- Fixed an issue with the startup cleanup queries
+
+#### Other
+- Performance improvements on MongoDB queries
+- Removed confirmation modal for deleting a bookmark
+- Complete JavaScript refactoring
+- Better API error management
+- General refactorings and improvements
+- Sonar refactorings
+- Version bumps
+
 ## Version 3.1.3  - 27.06.2025
 
 #### Fixed

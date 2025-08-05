@@ -1,6 +1,14 @@
 All notable changes to this project will be documented in this file.
 
-## Version 3.2.0  - Unreleased
+## Version 3.3.0  - 05.08.2025
+
+#### Added
+- Added archive function
+
+#### Other
+- Version bumps
+
+## Version 3.2.0  - 01.07.2025
 
 #### Added
 - Added the option to rename a category

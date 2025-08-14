@@ -1,5 +1,13 @@
 All notable changes to this project will be documented in this file.
 
+## Version 3.3.1  - Unreleased
+
+#### Added
+- Added CSRF validation
+
+#### Other
+- Version bumps
+
 ## Version 3.3.0  - 05.08.2025
 
 #### Added

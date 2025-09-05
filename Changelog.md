@@ -1,6 +1,16 @@
 All notable changes to this project will be documented in this file.
 
-## Version 3.3.1  - Unreleased
+## Version 4.0.0  - Unreleased
+
+#### Added
+- Added Dark mode
+- Added E-Mail notifications for account changes
+
+#### Other
+- Version bumps
+- Refactored MFA handling
+
+## Version 3.3.1  - 05.09.2025
 
 #### Added
 - Added CSRF validation

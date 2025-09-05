@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 #### Other
 - Version bumps
 - Refactored MFA handling
+- Adopted settings handling
 
 ## Version 3.3.1  - 05.09.2025
 

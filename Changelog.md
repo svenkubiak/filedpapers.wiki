@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## Version 4.0.0  - Unreleased
+## Version 4.0.0  - 03.11.2025
 
 #### Added
 - Added Dark mode

@@ -1,5 +1,16 @@
 All notable changes to this project will be documented in this file.
 
+## Version 4.0.2  - 15.11.2025
+
+#### Other
+- Version bumps
+- UI improvements
+
+## Version 4.0.1  - 04.11.2025
+
+#### Other
+- Optimized preview generation
+
 ## Version 4.0.0  - 03.11.2025
 
 #### Added

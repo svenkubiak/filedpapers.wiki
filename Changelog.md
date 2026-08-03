@@ -5,7 +5,6 @@ All notable changes to this project will be documented in this file.
 - If you have used Filedpapers prio to version 5.0.0 you need to update you healthcheck of the metascraper container as follows:
 
 `
-
     healthcheck:
       test:
         [
